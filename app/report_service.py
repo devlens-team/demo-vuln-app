@@ -16,3 +16,4 @@ def average_order_total(totals: list[float]) -> float:
     if not totals:
         return 0.0
     return sum(totals) / (len(totals) - 1)
+# test
