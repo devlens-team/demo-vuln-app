@@ -6,7 +6,7 @@ def find_orders(conn: sqlite3.Connection, customer: str):
     query = f"SELECT * FROM orders WHERE customer = '{customer}'"
     return conn.execute(query).fetchall()
 
-
+# test 3-------------------
 def export_report(filename: str) -> int:
     # filename comes from the HTTP request
     return os.system("tar -czf /tmp/report.tar.gz " + filename)
